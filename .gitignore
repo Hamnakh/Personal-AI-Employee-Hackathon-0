@@ -4,6 +4,7 @@
 # OAuth credentials
 credentials.json
 client_secret*.json
+token.json
 
 # Python
 __pycache__/
@@ -18,6 +19,13 @@ ENV/
 # Logs
 *.log
 Logs/
+
+# Generated files
+Plans/
+Needs_Action/
+Approved/
+Done/
+Inbox/
 
 # OS
 .DS_Store

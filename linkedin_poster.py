@@ -40,12 +40,12 @@ class Config:
     LOGS_DIR = VAULT_DIR / "Logs"
     
     # LinkedIn API settings
-    LINKEDIN_ACCESS_TOKEN = os.getenv("LINKEDIN_ACCESS_TOKEN", "AQWse70N8EYCp3JsoV2yzF5AT7pT6pZE1LLEsG1ulfsyRqtz9kpZdpii4YTn7Vd9_07yvFwzsgGUlf34rOXwM9Y4hcAjW5Nx5zuqT0YkGFkVd1uvOWl5om6DkSi9-ywrD5zAL7gyi8yba1jlEsbKNGmHm2P6pol55WFzVclAyujo_3B0gZ6Z-l9Vv7DG2mUNXHh3mHGEyZ27ULMrFK0EosWBaKnop_i5lujOeKpSPbXNiSGVqUs9nX6r0Q5NUziQj92tDYIetjvAq43HmBWRZHHnusr68tmxqjrBx7t7ViicGllVWjS7rrQxJk80gkhNLUTZ-XQRYZ6Zv9jsSNUr735GA6sr1A")
-    LINKEDIN_AUTHOR_URN = os.getenv("LINKEDIN_AUTHOR_URN", "urn:li:person:EjtMXECiWd")
+    LINKEDIN_ACCESS_TOKEN = os.getenv("LINKEDIN_ACCESS_TOKEN")
+    LINKEDIN_AUTHOR_URN = os.getenv("LINKEDIN_AUTHOR_URN")
     LINKEDIN_API_URL = "https://api.linkedin.com/v2/ugcPosts"
-    
+
     # Qwen/OpenRouter API settings
-    OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY", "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")
+    OPENROUTER_API_KEY = os.getenv("OPENROUTER_API_KEY")
     OPENROUTER_MODEL = os.getenv("OPENROUTER_MODEL", "openai/gpt-4o-mini")
     OPENROUTER_BASE_URL = "https://openrouter.ai/api/v1"
     
