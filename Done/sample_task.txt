@@ -1,0 +1,12 @@
+# Sample Task
+
+This is a sample task to demonstrate the system functionality.
+
+- Create a project plan
+- Develop the solution
+- Test the implementation
+- Document the results
+
+Priority: High
+Deadline: 2026-02-28
+Resources needed: Development environment, testing tools

@@ -1,0 +1,22 @@
+# Local AI Employee System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# File System Monitoring
+watchdog>=3.0.0
+
+# Gmail API
+google-api-python-client>=2.0.0
+google-auth>=2.0.0
+google-auth-oauthlib>=1.0.0
+
+# Browser Automation
+playwright>=1.40.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Scheduling
+schedule>=1.2.0
+
+# HTTP Requests
+requests>=2.31.0

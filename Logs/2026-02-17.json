@@ -1,0 +1,91 @@
+[
+  {
+    "timestamp": "2026-02-17T19:07:15.660Z",
+    "action_type": "SERVER_STARTED",
+    "source_file": "email_server.js",
+    "result": "SUCCESS",
+    "risk_level": "LOW",
+    "human_approval_status": "NOT_REQUIRED",
+    "details": {
+      "port": 3000,
+      "host": "localhost",
+      "dry_run": true
+    },
+    "correlation_id": "corr_1771355235660_5821"
+  },
+  {
+    "timestamp": "2026-02-17T19:07:42.127Z",
+    "action_type": "EMAIL_SEND_REQUEST",
+    "source_file": "email_server.js",
+    "result": "PENDING",
+    "risk_level": "MEDIUM",
+    "human_approval_status": "NOT_REQUIRED",
+    "details": {
+      "endpoint": "/send-email",
+      "method": "POST"
+    },
+    "correlation_id": "corr_1771355262127_3308"
+  },
+  {
+    "timestamp": "2026-02-17T19:07:42.145Z",
+    "action_type": "EMAIL_SENT",
+    "source_file": "email_server.js",
+    "result": "SUCCESS",
+    "risk_level": "MEDIUM",
+    "human_approval_status": "AUTO_APPROVED",
+    "details": {
+      "to": [
+        "recipient@example.com"
+      ],
+      "subject": "Test Email",
+      "message_id": "dry_run_1771355262144",
+      "dry_run": true,
+      "correlation_id": "corr_1771355262127_3308"
+    },
+    "correlation_id": "corr_1771355262145_3019"
+  },
+  {
+    "timestamp": "2026-02-17T19:08:17.012Z",
+    "action_type": "EMAIL_SEND_REQUEST",
+    "source_file": "email_server.js",
+    "result": "PENDING",
+    "risk_level": "MEDIUM",
+    "human_approval_status": "NOT_REQUIRED",
+    "details": {
+      "endpoint": "/send-email",
+      "method": "POST"
+    },
+    "correlation_id": "corr_1771355297012_8665"
+  },
+  {
+    "timestamp": "2026-02-17T19:08:17.017Z",
+    "action_type": "EMAIL_VALIDATION_FAILED",
+    "source_file": "email_server.js",
+    "result": "FAILURE",
+    "risk_level": "LOW",
+    "human_approval_status": "NOT_REQUIRED",
+    "details": {
+      "errors": [
+        "Invalid sender email format: invalid-email",
+        "Email subject is required",
+        "Email body (text or html) is required"
+      ],
+      "correlation_id": "corr_1771355297012_8665"
+    },
+    "correlation_id": "corr_1771355297017_5616"
+  },
+  {
+    "timestamp": "2026-02-17T19:36:18.614Z",
+    "action_type": "SERVER_STARTED",
+    "source_file": "email_server.js",
+    "result": "SUCCESS",
+    "risk_level": "LOW",
+    "human_approval_status": "NOT_REQUIRED",
+    "details": {
+      "port": 3000,
+      "host": "localhost",
+      "dry_run": true
+    },
+    "correlation_id": "corr_1771356978614_8954"
+  }
+]
