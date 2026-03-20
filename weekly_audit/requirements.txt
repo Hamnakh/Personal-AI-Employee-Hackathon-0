@@ -1,0 +1,8 @@
+# Weekly Business Audit Requirements
+
+# Core dependencies (all standard library)
+# No external dependencies required!
+
+# Optional: for enhanced functionality
+# pandas>=2.0.0          # Advanced data analysis
+# numpy>=1.24.0          # Numerical operations

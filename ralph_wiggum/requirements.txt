@@ -1,0 +1,8 @@
+# Ralph Wiggum Loop Requirements
+
+# Core dependencies (all standard library)
+# No external dependencies required!
+
+# Optional: for enhanced functionality
+# watchdog>=3.0.0        # File system monitoring
+# rich>=13.0.0           # Pretty terminal output

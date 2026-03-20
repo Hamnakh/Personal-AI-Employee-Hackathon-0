@@ -1,0 +1,8 @@
+# Audit Logging Requirements
+
+# Core dependencies (all standard library)
+# No external dependencies required!
+
+# Optional: for enhanced functionality
+# pandas>=2.0.0          # Advanced log analysis
+# matplotlib>=3.7.0      # Charts and graphs
